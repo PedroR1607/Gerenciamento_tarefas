@@ -1,4 +1,5 @@
- const inputTarefa = document.getElementById("inputTarefa");
+//Comentário unicamente pra teste
+const inputTarefa = document.getElementById("inputTarefa");
     const btnAdicionar = document.getElementById("btnAdicionar");
     const listaTarefas = document.getElementById("listaTarefas");
     const contador = document.getElementById("contador");
